@@ -1,0 +1,84 @@
+[gd_scene load_steps=4 format=3 uid="uid://drlotvk4dl345"]
+
+[ext_resource type="Texture2D" uid="uid://doj5ft6lqboyy" path="res://source/govp.jpg" id="1_m2qaw"]
+[ext_resource type="FontFile" uid="uid://dmgf8lvt2t4sv" path="res://source/VonwaonBitmap-16px.ttf" id="2_mhtij"]
+[ext_resource type="Script" uid="uid://cuh3ao4tlbe7a" path="res://event/diplomacy/11.gd" id="3_m2qaw"]
+
+[node name="1" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_m2qaw")
+
+[node name="Label" type="Label" parent="."]
+offset_left = -111.0
+offset_top = -405.0
+offset_right = 121.0
+offset_bottom = -288.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_mhtij")
+theme_override_font_sizes/font_size = 116
+text = "简报"
+
+[node name="Label2" type="Label" parent="."]
+offset_left = -270.0
+offset_top = -257.0
+offset_right = 277.0
+offset_bottom = 48.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_mhtij")
+theme_override_font_sizes/font_size = 41
+text = "为抵制韩方广播部门提议以眼
+还眼，在38°线新建100座扩
+音塔（单塔覆盖5公里）。总
+后勤部测算耗资占年度军费
+12%。咸镜北道农民抗议广播
+干扰耕作，安全部监测到蓄意
+破坏事件月增300%。"
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("3_m2qaw")
+button1_finance = -1.0
+button1_sovereignty = 2.0
+button1_pressure = 2
+button2_finance = -0.5
+button2_pressure = 2
+button3_sovereignty = -0.5
+button3_pressure = 1
+
+[node name="Button" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = -227.0
+offset_top = 74.0
+offset_right = -49.0
+offset_bottom = 173.0
+theme_override_fonts/font = ExtResource("2_mhtij")
+theme_override_font_sizes/font_size = 66
+text = "全功率推进建设"
+
+[node name="Button2" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = -256.0
+offset_top = 182.0
+offset_right = 280.0
+offset_bottom = 281.0
+theme_override_fonts/font = ExtResource("2_mhtij")
+theme_override_font_sizes/font_size = 66
+text = "缩减至象征性10座"
+
+[node name="Button3" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = -227.0
+offset_top = 287.0
+offset_right = -49.0
+offset_bottom = 386.0
+theme_override_fonts/font = ExtResource("2_mhtij")
+theme_override_font_sizes/font_size = 66
+text = "放弃提议"
+
+[connection signal="pressed" from="Control/Button" to="Control" method="_on_button_pressed"]
+[connection signal="pressed" from="Control/Button2" to="Control" method="_on_button_2_pressed"]
+[connection signal="pressed" from="Control/Button3" to="Control" method="_on_button_3_pressed"]

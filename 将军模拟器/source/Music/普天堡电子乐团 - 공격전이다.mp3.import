@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cg5hl7msopgbr"
+path="res://.godot/imported/普天堡电子乐团 - 공격전이다.mp3-6a92332cf517fe9e0eb7ef0ac7b8ae4d.mp3str"
+
+[deps]
+
+source_file="res://source/Music/普天堡电子乐团 - 공격전이다.mp3"
+dest_files=["res://.godot/imported/普天堡电子乐团 - 공격전이다.mp3-6a92332cf517fe9e0eb7ef0ac7b8ae4d.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

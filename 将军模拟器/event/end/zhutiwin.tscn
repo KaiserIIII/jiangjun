@@ -1,0 +1,36 @@
+[gd_scene load_steps=4 format=3 uid="uid://c6w2psil7lwr8"]
+
+[ext_resource type="Texture2D" uid="uid://b3cops2gr8nkd" path="res://source/changj/zhutiwin.png" id="1_6w3uj"]
+[ext_resource type="FontFile" uid="uid://dmgf8lvt2t4sv" path="res://source/VonwaonBitmap-16px.ttf" id="2_qs5x6"]
+[ext_resource type="Script" uid="uid://dm4mmvgm44plu" path="res://event/end/button.gd" id="3_765dv"]
+
+[node name="caizhingwin" type="Node2D"]
+
+[node name="Zhutiwin" type="Sprite2D" parent="."]
+position = Vector2(959.306, 578.5)
+scale = Vector2(0.299745, 0.299745)
+texture = ExtResource("1_6w3uj")
+
+[node name="Label" type="Label" parent="."]
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_colors/font_color = Color(0.133333, 0.137255, 0.137255, 1)
+theme_override_fonts/font = ExtResource("2_qs5x6")
+theme_override_font_sizes/font_size = 81
+text = "朝鲜在您的领导下，全国人
+民没有半点恻隐之心全部死
+心塌地地忠诚于您，您真正
+实现了主体思想，成为了这
+个主体大脑，人民将任您
+操控。"
+
+[node name="Button" type="Button" parent="."]
+offset_left = 419.0
+offset_top = 459.0
+offset_right = 719.0
+offset_bottom = 599.0
+theme_override_font_sizes/font_size = 96
+text = "万岁！"
+script = ExtResource("3_765dv")
+
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]

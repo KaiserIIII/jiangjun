@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://bw74kgoaxsj61"]
+
+[ext_resource type="Texture2D" uid="uid://ntgacbot3t8n" path="res://source/jiangjun.aseprite" id="1_5pdbp"]
+[ext_resource type="Script" uid="uid://bkohalqmbo53m" path="res://daima/jiangjun.gd" id="1_mon31"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_5pdbp"]
+
+[node name="CharacterBody2D" type="CharacterBody2D"]
+script = ExtResource("1_mon31")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+scale = Vector2(3.415, 3.415)
+shape = SubResource("CircleShape2D_5pdbp")
+
+[node name="Jiangjun" type="Sprite2D" parent="."]
+texture = ExtResource("1_5pdbp")

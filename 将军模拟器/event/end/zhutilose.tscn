@@ -1,0 +1,37 @@
+[gd_scene load_steps=4 format=3 uid="uid://b4wifkt5h7fro"]
+
+[ext_resource type="Texture2D" uid="uid://bwp5nm3waulqe" path="res://source/changj/zhutilose.png" id="1_fm5nh"]
+[ext_resource type="FontFile" uid="uid://dmgf8lvt2t4sv" path="res://source/VonwaonBitmap-16px.ttf" id="2_iu01v"]
+[ext_resource type="Script" uid="uid://d13lvucix6mvq" path="res://event/end/button1.gd" id="3_arb57"]
+
+[node name="caizhingwin" type="Node2D"]
+
+[node name="Zhutilose" type="Sprite2D" parent="."]
+position = Vector2(963.509, 790.5)
+scale = Vector2(0.394881, 0.394881)
+texture = ExtResource("1_fm5nh")
+
+[node name="Label" type="Label" parent="."]
+offset_left = 1145.0
+offset_top = 2.0
+offset_right = 1929.0
+offset_bottom = 235.0
+theme_override_colors/font_color = Color(0.133333, 0.137255, 0.137255, 1)
+theme_override_fonts/font = ExtResource("2_iu01v")
+theme_override_font_sizes/font_size = 56
+text = "您的统治不得民心，尤其是军队
+的心，一场军事政变彻底将您没
+出了这个世界，在天上看着平壤
+的阅兵式，您内心五味杂陈。"
+
+[node name="Button" type="Button" parent="."]
+offset_left = 1554.0
+offset_top = 303.0
+offset_right = 1880.0
+offset_bottom = 418.0
+theme_override_fonts/font = ExtResource("2_iu01v")
+theme_override_font_sizes/font_size = 106
+text = "可恶！"
+script = ExtResource("3_arb57")
+
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]

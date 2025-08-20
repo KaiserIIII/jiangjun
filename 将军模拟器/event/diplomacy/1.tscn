@@ -1,0 +1,85 @@
+[gd_scene load_steps=4 format=3 uid="uid://df2xbvrfsvrst"]
+
+[ext_resource type="Texture2D" uid="uid://doj5ft6lqboyy" path="res://source/govp.jpg" id="1_ren47"]
+[ext_resource type="FontFile" uid="uid://dmgf8lvt2t4sv" path="res://source/VonwaonBitmap-16px.ttf" id="2_233ye"]
+[ext_resource type="Script" uid="uid://c7e7ki1fftbyl" path="res://event/diplomacy/2.gd" id="3_rmnmn"]
+
+[node name="1" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_ren47")
+
+[node name="Label" type="Label" parent="."]
+offset_left = -111.0
+offset_top = -405.0
+offset_right = 121.0
+offset_bottom = -288.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_233ye")
+theme_override_font_sizes/font_size = 116
+text = "简报"
+
+[node name="Label2" type="Label" parent="."]
+offset_left = -270.0
+offset_top = -257.0
+offset_right = 277.0
+offset_bottom = 48.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_233ye")
+theme_override_font_sizes/font_size = 41
+text = "为迎接建党80周年，计划扩建
+广场并采用德国LED屏展示领
+袖影像。但进口设备需耗资
+900万美元，相当全国医疗预
+算17%。退伍军官联名抗议
+“谄媚西方技术”，联合国制裁
+禁止高科技设备输入。"
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("3_rmnmn")
+button1_finance = -1.0
+button1_sovereignty = 1.0
+button1_pressure = 0
+button2_finance = -2.0
+button2_sovereignty = 2.0
+button3_finance = 1.0
+button3_sovereignty = -1.0
+button3_pressure = 2
+
+[node name="Button" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = -227.0
+offset_top = 74.0
+offset_right = -49.0
+offset_bottom = 173.0
+theme_override_fonts/font = ExtResource("2_233ye")
+theme_override_font_sizes/font_size = 66
+text = "本土石材扩建"
+
+[node name="Button2" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = -227.0
+offset_top = 182.0
+offset_right = -49.0
+offset_bottom = 281.0
+theme_override_fonts/font = ExtResource("2_233ye")
+theme_override_font_sizes/font_size = 66
+text = "走私进口组件"
+
+[node name="Button3" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = -227.0
+offset_top = 287.0
+offset_right = -49.0
+offset_bottom = 386.0
+theme_override_fonts/font = ExtResource("2_233ye")
+theme_override_font_sizes/font_size = 66
+text = "取消改建计划"
+
+[connection signal="pressed" from="Control/Button" to="Control" method="_on_button_pressed"]
+[connection signal="pressed" from="Control/Button2" to="Control" method="_on_button_2_pressed"]
+[connection signal="pressed" from="Control/Button3" to="Control" method="_on_button_3_pressed"]

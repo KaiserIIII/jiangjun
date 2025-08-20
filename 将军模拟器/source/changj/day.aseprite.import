@@ -1,0 +1,25 @@
+[remap]
+
+importer="Aseprite AnimatedSprite2D Import"
+type="PackedScene"
+uid="uid://dhxlj6xsjgj5k"
+path="res://.godot/imported/day.aseprite-19e8a2124ee3dd803eac92d1cb6b110e.scn"
+
+[deps]
+
+source_file="res://source/changj/day.aseprite"
+dest_files=["res://.godot/imported/day.aseprite-19e8a2124ee3dd803eac92d1cb6b110e.scn"]
+
+[params]
+
+spritesheet/layout=0
+spritesheet/fixed_rows_count=1
+spritesheet/fixed_columns_count=1
+spritesheet/border_type=0
+spritesheet/trim=false
+spritesheet/ignore_empty=false
+spritesheet/merge_duplicates=false
+animation/default/name="default"
+animation/default/direction=0
+animation/default/repeat_count=0
+animation/autoplay=""

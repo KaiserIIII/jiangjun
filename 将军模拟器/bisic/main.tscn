@@ -1,0 +1,105 @@
+[gd_scene load_steps=6 format=3 uid="uid://jsq5u2icfavo"]
+
+[ext_resource type="Texture2D" uid="uid://sfec15xn35dk" path="res://source/changj/main.png" id="1_eqvof"]
+[ext_resource type="FontFile" uid="uid://dmgf8lvt2t4sv" path="res://source/VonwaonBitmap-16px.ttf" id="2_cgppq"]
+[ext_resource type="Script" uid="uid://vvpsvp3yu4xj" path="res://daima/ui.gd" id="2_m6ow4"]
+[ext_resource type="PackedScene" uid="uid://bw74kgoaxsj61" path="res://bisic/jiangjun.tscn" id="3_fuuel"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_m6ow4"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Main" type="Sprite2D" parent="."]
+position = Vector2(946.333, 481.75)
+scale = Vector2(1.20875, 1.20875)
+texture = ExtResource("1_eqvof")
+
+[node name="Label" type="Label" parent="Main"]
+offset_left = -325.405
+offset_top = 277.353
+offset_right = 433.595
+offset_bottom = 334.353
+theme_override_colors/font_color = Color(0.941176, 0.964706, 0.941176, 1)
+theme_override_fonts/font = ExtResource("2_cgppq")
+theme_override_font_sizes/font_size = 41
+text = "朝鲜人民的组织者和向导朝鲜劳动党万岁!"
+
+[node name="ui" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("2_m6ow4")
+
+[node name="Label" type="Label" parent="ui"]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 7.0
+offset_right = 613.0
+offset_bottom = 254.0
+theme_override_colors/font_color = Color(1, 0.843137, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_outline_size = 30
+theme_override_fonts/font = ExtResource("2_cgppq")
+theme_override_font_sizes/font_size = 121
+text = "将军模拟器
+By Kaiser"
+
+[node name="Button" type="Button" parent="ui"]
+layout_mode = 0
+offset_left = 1447.0
+offset_top = 313.0
+offset_right = 1807.0
+offset_bottom = 534.0
+theme_override_fonts/font = ExtResource("2_cgppq")
+theme_override_font_sizes/font_size = 156
+text = "设置"
+
+[node name="Button3" type="Button" parent="ui"]
+layout_mode = 0
+offset_left = 1447.0
+offset_top = 54.0
+offset_right = 1807.0
+offset_bottom = 275.0
+theme_override_fonts/font = ExtResource("2_cgppq")
+theme_override_font_sizes/font_size = 156
+text = "游玩"
+
+[node name="Button2" type="Button" parent="ui"]
+layout_mode = 0
+offset_left = 1447.0
+offset_top = 561.0
+offset_right = 1807.0
+offset_bottom = 782.0
+theme_override_fonts/font = ExtResource("2_cgppq")
+theme_override_font_sizes/font_size = 156
+text = "退出"
+
+[node name="CharacterBody2D" parent="." instance=ExtResource("3_fuuel")]
+position = Vector2(204, 885)
+scale = Vector2(3.14576, 3.14576)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(948, 1075)
+shape = SubResource("WorldBoundaryShape2D_m6ow4")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(3, 513)
+rotation = 1.57079
+shape = SubResource("WorldBoundaryShape2D_m6ow4")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(1042, 4)
+rotation = 3.14159
+shape = SubResource("WorldBoundaryShape2D_m6ow4")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(1915, 401)
+rotation = 4.71238
+shape = SubResource("WorldBoundaryShape2D_m6ow4")
+
+[connection signal="pressed" from="ui/Button" to="ui" method="_on_button_pressed"]
+[connection signal="pressed" from="ui/Button3" to="ui" method="_on_button_3_pressed"]
+[connection signal="pressed" from="ui/Button2" to="ui" method="_on_button_2_pressed"]

@@ -1,0 +1,38 @@
+[gd_scene load_steps=4 format=3 uid="uid://ccpoporgclmwt"]
+
+[ext_resource type="Texture2D" uid="uid://56k4as8vneug" path="res://source/changj/win1.png" id="1_w8tjo"]
+[ext_resource type="FontFile" uid="uid://dmgf8lvt2t4sv" path="res://source/VonwaonBitmap-16px.ttf" id="2_vb3fj"]
+[ext_resource type="Script" uid="uid://7u16ww5humi5" path="res://event/end/button4.gd" id="3_c4v1p"]
+
+[node name="caizhingwin" type="Node2D"]
+
+[node name="Win1" type="Sprite2D" parent="."]
+position = Vector2(960.75, 637.5)
+scale = Vector2(0.266875, 0.266875)
+texture = ExtResource("1_w8tjo")
+
+[node name="Label" type="Label" parent="."]
+offset_left = 2.0
+offset_top = 3.0
+offset_right = 6402.0
+offset_bottom = 325.0
+theme_override_colors/font_color = Color(0.133333, 0.137255, 0.137255, 1)
+theme_override_fonts/font = ExtResource("2_vb3fj")
+theme_override_font_sizes/font_size = 50
+text = "朝鲜在您的领导下，主体不再是冷冰
+冰的概念，主体已成为一个有机的实
+体，其他国家还如分散的多细胞肉团
+，而朝鲜已然成为一个可以进行分化
+高等生物，人类的新时代即将来临。"
+
+[node name="Button" type="Button" parent="."]
+offset_left = 439.0
+offset_top = 280.0
+offset_right = 649.0
+offset_bottom = 426.0
+theme_override_font_sizes/font_size = 101
+text = "飞升！
+"
+script = ExtResource("3_c4v1p")
+
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]

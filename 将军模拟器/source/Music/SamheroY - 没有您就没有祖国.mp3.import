@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://d2k46dogsji8p"
+path="res://.godot/imported/SamheroY - 没有您就没有祖国.mp3-7f34370f557a845e7d4e06a576bcc4ef.mp3str"
+
+[deps]
+
+source_file="res://source/Music/SamheroY - 没有您就没有祖国.mp3"
+dest_files=["res://.godot/imported/SamheroY - 没有您就没有祖国.mp3-7f34370f557a845e7d4e06a576bcc4ef.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

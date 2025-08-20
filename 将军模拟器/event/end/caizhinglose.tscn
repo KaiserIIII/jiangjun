@@ -1,0 +1,37 @@
+[gd_scene load_steps=4 format=3 uid="uid://c1gtmh5dhg6xf"]
+
+[ext_resource type="Texture2D" uid="uid://bjwhd671oeiym" path="res://source/changj/caizhenglose.png" id="1_mnjaq"]
+[ext_resource type="FontFile" uid="uid://dmgf8lvt2t4sv" path="res://source/VonwaonBitmap-16px.ttf" id="2_shc0g"]
+[ext_resource type="Script" uid="uid://c5sl5qeopk8pe" path="res://event/end/button3.gd" id="3_v2gwq"]
+
+[node name="caizhingwin" type="Node2D"]
+
+[node name="Caizhenglose" type="Sprite2D" parent="."]
+position = Vector2(962.116, 536.5)
+scale = Vector2(0.24977, 0.24977)
+texture = ExtResource("1_mnjaq")
+
+[node name="Label" type="Label" parent="."]
+offset_left = 1096.0
+offset_top = 8.0
+offset_right = 3794.0
+offset_bottom = 80.0
+theme_override_colors/font_color = Color(0.941176, 0.964706, 0.941176, 1)
+theme_override_fonts/font = ExtResource("2_shc0g")
+theme_override_font_sizes/font_size = 71
+text = "在您的领导下，国库亏空，
+国家难以控制市场正常运
+行，朝鲜再次进入苦难行
+军时期。"
+
+[node name="Button" type="Button" parent="."]
+offset_left = 1462.0
+offset_top = 287.0
+offset_right = 1642.0
+offset_bottom = 413.0
+theme_override_fonts/font = ExtResource("2_shc0g")
+theme_override_font_sizes/font_size = 86
+text = "饿！"
+script = ExtResource("3_v2gwq")
+
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]

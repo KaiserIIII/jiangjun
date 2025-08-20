@@ -1,0 +1,87 @@
+[gd_scene load_steps=4 format=3 uid="uid://bm4hewotou1hi"]
+
+[ext_resource type="Texture2D" uid="uid://doj5ft6lqboyy" path="res://source/govp.jpg" id="1_w5rrl"]
+[ext_resource type="FontFile" uid="uid://dmgf8lvt2t4sv" path="res://source/VonwaonBitmap-16px.ttf" id="2_hh623"]
+[ext_resource type="Script" uid="uid://r0x150tfy3rn" path="res://event/main/4.gd" id="3_w5rrl"]
+
+[node name="1" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_w5rrl")
+
+[node name="Label" type="Label" parent="."]
+offset_left = -158.0
+offset_top = -377.0
+offset_right = 828.0
+offset_bottom = -260.0
+scale = Vector2(0.498149, 0.498149)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_hh623")
+theme_override_font_sizes/font_size = 116
+text = "白头山血统"
+
+[node name="Label2" type="Label" parent="."]
+offset_left = -278.0
+offset_top = -287.0
+offset_right = 296.0
+offset_bottom = 70.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_hh623")
+theme_override_font_sizes/font_size = 41
+text = "白头山血统的一代目正是金日
+成将军，其骑着白马，在零下
+40摄氏度的满洲地区，开展抗
+日活动的老将军（虽然不是）
+的宏伟形象深入人心，所以为
+了体现血统的纯正，历代太阳
+都在尽力有着金日成的形象。"
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("3_w5rrl")
+button1_finance = -0.5
+button1_sovereignty = 0.5
+button1_pressure = -1
+button2_finance = 0.0
+button2_sovereignty = 0.0
+button2_pressure = -1
+button3_finance = -1.0
+button3_sovereignty = 1.0
+button3_pressure = -2
+
+[node name="Button" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = -227.0
+offset_top = 74.0
+offset_right = -49.0
+offset_bottom = 173.0
+theme_override_fonts/font = ExtResource("2_hh623")
+theme_override_font_sizes/font_size = 66
+text = "全国挑选白马"
+
+[node name="Button2" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = -227.0
+offset_top = 182.0
+offset_right = -49.0
+offset_bottom = 281.0
+theme_override_fonts/font = ExtResource("2_hh623")
+theme_override_font_sizes/font_size = 66
+text = "独自长白山巡游"
+
+[node name="Button3" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = -227.0
+offset_top = 287.0
+offset_right = -49.0
+offset_bottom = 386.0
+theme_override_fonts/font = ExtResource("2_hh623")
+theme_override_font_sizes/font_size = 66
+text = "在长白山骑白马"
+
+[connection signal="pressed" from="Control/Button" to="Control" method="_on_button_pressed"]
+[connection signal="pressed" from="Control/Button2" to="Control" method="_on_button_2_pressed"]
+[connection signal="pressed" from="Control/Button3" to="Control" method="_on_button_3_pressed"]

@@ -1,0 +1,79 @@
+[gd_scene load_steps=4 format=3 uid="uid://dd528wps4xxs7"]
+
+[ext_resource type="Texture2D" uid="uid://doj5ft6lqboyy" path="res://source/govp.jpg" id="1_osgiv"]
+[ext_resource type="FontFile" uid="uid://dmgf8lvt2t4sv" path="res://source/VonwaonBitmap-16px.ttf" id="2_w5ttm"]
+[ext_resource type="Script" uid="uid://cyndsvciwlspt" path="res://event/economy/11.gd" id="3_w5ttm"]
+
+[node name="1" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_osgiv")
+
+[node name="Label" type="Label" parent="."]
+offset_left = -111.0
+offset_top = -405.0
+offset_right = 121.0
+offset_bottom = -288.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_w5ttm")
+theme_override_font_sizes/font_size = 116
+text = "简报"
+
+[node name="Label2" type="Label" parent="."]
+offset_left = -270.0
+offset_top = -256.0
+offset_right = 304.0
+offset_bottom = 56.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_w5ttm")
+theme_override_font_sizes/font_size = 41
+text = "宁边核设施废料储存达临界
+值，辐射泄漏风险指数7级
+（最高8级）。熊国提议有偿
+处理但费用抵3年石油进口。
+国际卫星监测到异常热源"
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("3_w5ttm")
+button1_finance = -1.0
+button1_sovereignty = 0.5
+button2_finance = -0.5
+button2_pressure = 2
+button3_finance = 0.5
+button3_sovereignty = -0.5
+button3_pressure = 1
+
+[node name="Button" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = -227.0
+offset_top = 74.0
+offset_right = -49.0
+offset_bottom = 173.0
+theme_override_font_sizes/font_size = 66
+text = "熊国付费处理"
+
+[node name="Button2" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = -227.0
+offset_top = 182.0
+offset_right = -49.0
+offset_bottom = 281.0
+theme_override_font_sizes/font_size = 66
+text = "深海封存"
+
+[node name="Button3" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = -227.0
+offset_top = 287.0
+offset_right = -49.0
+offset_bottom = 386.0
+theme_override_font_sizes/font_size = 66
+text = "改建辐射电站"
+
+[connection signal="pressed" from="Control/Button" to="Control" method="_on_button_pressed"]
+[connection signal="pressed" from="Control/Button2" to="Control" method="_on_button_2_pressed"]
+[connection signal="pressed" from="Control/Button3" to="Control" method="_on_button_3_pressed"]

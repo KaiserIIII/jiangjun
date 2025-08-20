@@ -1,0 +1,107 @@
+[gd_scene load_steps=7 format=3 uid="uid://c5whd1ectrod"]
+
+[ext_resource type="Texture2D" uid="uid://ie8tyb44flat" path="res://source/changj/set1.png" id="1_edysk"]
+[ext_resource type="FontFile" uid="uid://dmgf8lvt2t4sv" path="res://source/VonwaonBitmap-16px.ttf" id="2_2g34i"]
+[ext_resource type="Script" uid="uid://sx8jtfp2f126" path="res://daima/quanp.gd" id="3_nmuxk"]
+[ext_resource type="Script" uid="uid://cajv6b6jm6m31" path="res://daima/music.gd" id="4_nmuxk"]
+[ext_resource type="PackedScene" uid="uid://bw74kgoaxsj61" path="res://bisic/jiangjun.tscn" id="5_yf453"]
+
+[sub_resource type="GDScript" id="GDScript_585tl"]
+script/source = "extends HSlider
+@export var audio_bus_name:String
+
+var audio_bus_id
+func _ready():
+	audio_bus_id = AudioServer.get_bus_index(audio_bus_name)
+
+
+
+func _on_value_changed(value: float) -> void:
+	var db = linear_to_db(value)
+	AudioServer.set_bus_volume_db(audio_bus_id, db)
+"
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Set1" type="Sprite2D" parent="."]
+position = Vector2(957, 717)
+scale = Vector2(0.351103, 0.351103)
+texture = ExtResource("1_edysk")
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="CheckButton" type="CheckButton" parent="Control"]
+layout_mode = 0
+offset_left = 107.0
+offset_top = 414.0
+offset_right = 422.0
+offset_bottom = 502.0
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_2g34i")
+theme_override_font_sizes/font_size = 41
+text = "全屏"
+script = ExtResource("3_nmuxk")
+
+[node name="HSlider" type="HSlider" parent="Control"]
+layout_mode = 0
+offset_left = 121.0
+offset_top = 337.0
+offset_right = 439.0
+offset_bottom = 353.0
+max_value = 1.0
+step = 0.05
+value = 1.0
+script = SubResource("GDScript_585tl")
+audio_bus_name = "Master"
+
+[node name="Label" type="Label" parent="Control"]
+layout_mode = 0
+offset_left = 115.0
+offset_top = 273.0
+offset_right = 217.0
+offset_bottom = 325.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_2g34i")
+theme_override_font_sizes/font_size = 51
+text = "音量"
+
+[node name="MenuButton" type="MenuButton" parent="Control"]
+layout_mode = 0
+offset_left = 1701.0
+offset_top = 35.0
+offset_right = 1881.0
+offset_bottom = 130.0
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_2g34i")
+theme_override_font_sizes/font_size = 86
+text = "音乐"
+script = ExtResource("4_nmuxk")
+
+[node name="Button" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = 111.0
+offset_top = 528.0
+offset_right = 201.0
+offset_bottom = 578.0
+theme_override_fonts/font = ExtResource("2_2g34i")
+theme_override_font_sizes/font_size = 41
+text = "返回"
+
+[node name="CharacterBody2D" parent="." instance=ExtResource("5_yf453")]
+position = Vector2(920, 949)
+
+[connection signal="toggled" from="Control/CheckButton" to="Control/CheckButton" method="_on_toggled"]
+[connection signal="value_changed" from="Control/HSlider" to="Control/HSlider" method="_on_value_changed"]
+[connection signal="pressed" from="Control/Button" to="Control/CheckButton" method="_on_button_pressed"]

@@ -1,0 +1,656 @@
+[gd_scene load_steps=37 format=3 uid="uid://c6ochbjioc8aq"]
+
+[ext_resource type="Texture2D" uid="uid://bj47lb8mw5n6o" path="res://source/changj/zhu1.aseprite" id="1_2ce43"]
+[ext_resource type="Texture2D" uid="uid://04jse42etxik" path="res://source/changj/zhu2.aseprite" id="2_ffx64"]
+[ext_resource type="PackedScene" uid="uid://bw74kgoaxsj61" path="res://bisic/jiangjun.tscn" id="2_ycl31"]
+[ext_resource type="Texture2D" uid="uid://7vs4ppv0cubi" path="res://source/changj/hottle.png" id="3_iir8i"]
+[ext_resource type="Texture2D" uid="uid://deykwmsgbpy4" path="res://source/changj/goverment.png" id="4_2ce43"]
+[ext_resource type="FontFile" uid="uid://dmgf8lvt2t4sv" path="res://source/VonwaonBitmap-16px.ttf" id="5_2ce43"]
+[ext_resource type="Script" uid="uid://bsom8rgnomki" path="res://bisic/gover.gd" id="6_7vk8o"]
+[ext_resource type="Texture2D" uid="uid://135u3vk4d2fq" path="res://source/changj/palce.png" id="6_iir8i"]
+[ext_resource type="Texture2D" uid="uid://dkivp3ruighrb" path="res://source/Music/house.png" id="7_ns42a"]
+[ext_resource type="Texture2D" uid="uid://cmm8wcvununbp" path="res://source/changj/dor11.png" id="8_2ce43"]
+[ext_resource type="Script" uid="uid://dym2h825s3wfy" path="res://bisic/dian.gd" id="9_1lv6a"]
+[ext_resource type="PackedScene" uid="uid://cf86xbp2jex76" path="res://source/changj/peolp.aseprite" id="9_2ce43"]
+[ext_resource type="Texture2D" uid="uid://doj5ft6lqboyy" path="res://source/govp.jpg" id="10_iir8i"]
+[ext_resource type="Script" uid="uid://cwkfy41wj8tmf" path="res://daima/gaozhi.gd" id="10_ns42a"]
+[ext_resource type="Script" uid="uid://0588yiovsuyg" path="res://bisic/55_guandi.gd" id="11_dx0n5"]
+[ext_resource type="Texture2D" uid="uid://b7dccerh1l1fl" path="res://source/bi/1chaoxbi.aseprite" id="12_pypdm"]
+[ext_resource type="Texture2D" uid="uid://bij7n60n1jo82" path="res://source/zhuti/1zhuti.aseprite" id="13_8mocl"]
+[ext_resource type="Script" uid="uid://cpurgjqq35c4w" path="res://bisic/caizheng.gd" id="14_6kgdj"]
+[ext_resource type="Texture2D" uid="uid://63ye886vlalk" path="res://source/yali/1yali.aseprite" id="14_ffx64"]
+[ext_resource type="Script" uid="uid://djlylftlxnawf" path="res://daima/label_4.gd" id="15_8mocl"]
+[ext_resource type="Script" uid="uid://de75hhro6frux" path="res://bisic/tali.gd" id="16_crdgq"]
+[ext_resource type="Script" uid="uid://qynk0000c5jo" path="res://bisic/zhuti.gd" id="16_ef1v8"]
+[ext_resource type="PackedScene" uid="uid://cdeofiaae8w52" path="res://source/changj/night.aseprite" id="19_kv15s"]
+[ext_resource type="PackedScene" uid="uid://dhxlj6xsjgj5k" path="res://source/changj/day.aseprite" id="20_0gti6"]
+[ext_resource type="Script" uid="uid://cajv6b6jm6m31" path="res://daima/music.gd" id="22_8k41p"]
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_rc3yo"]
+a = Vector2(150, -73)
+b = Vector2(149, 424)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_3amwh"]
+a = Vector2(-1, -90)
+b = Vector2(-1, 379)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_rxvf6"]
+b = Vector2(635, -2)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_cdgqy"]
+a = Vector2(-1292, 2)
+b = Vector2(164, -1)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_1kyf0"]
+b = Vector2(-648, -2)
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_ffx64"]
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_7vk8o"]
+a = Vector2(-30, -6.10352e-05)
+b = Vector2(40, 2.00012)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_1lv6a"]
+a = Vector2(-35, -0.999939)
+b = Vector2(49, -0.00012207)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7vk8o"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1lv6a"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3ne0a"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="主场景" type="Sprite2D" parent="."]
+position = Vector2(960, 539)
+texture = ExtResource("1_2ce43")
+
+[node name="主场景2" type="Sprite2D" parent="."]
+unique_name_in_owner = true
+visible = false
+position = Vector2(960, 539)
+texture = ExtResource("2_ffx64")
+
+[node name="CharacterBody2D" parent="." instance=ExtResource("2_ycl31")]
+position = Vector2(857, 423)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(625, 263)
+shape = SubResource("SegmentShape2D_rc3yo")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(954, 292)
+shape = SubResource("SegmentShape2D_3amwh")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(954, 671)
+shape = SubResource("SegmentShape2D_rxvf6")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(1418, 755)
+shape = SubResource("SegmentShape2D_cdgqy")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(774, 687)
+shape = SubResource("SegmentShape2D_1kyf0")
+
+[node name="CollisionShape2D6" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(425, 726)
+rotation = 1.57079
+shape = SubResource("WorldBoundaryShape2D_ffx64")
+
+[node name="CollisionShape2D7" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(1450, 709)
+rotation = -1.57079
+shape = SubResource("WorldBoundaryShape2D_ffx64")
+
+[node name="CollisionShape2D8" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(860, 254)
+rotation = -3.14159
+shape = SubResource("WorldBoundaryShape2D_ffx64")
+
+[node name="CollisionShape2D9" type="CollisionShape2D" parent="StaticBody2D"]
+unique_name_in_owner = true
+position = Vector2(774, 716)
+rotation = 1.57079
+shape = SubResource("SegmentShape2D_7vk8o")
+disabled = true
+
+[node name="CollisionShape2D10" type="CollisionShape2D" parent="StaticBody2D"]
+unique_name_in_owner = true
+position = Vector2(954, 720)
+rotation = -1.57079
+shape = SubResource("SegmentShape2D_1lv6a")
+disabled = true
+
+[node name="酒店" type="Sprite2D" parent="."]
+position = Vector2(1642.27, 409.09)
+scale = Vector2(0.081986, 0.081986)
+texture = ExtResource("3_iir8i")
+
+[node name="Gover" type="Sprite2D" parent="."]
+position = Vector2(1607, 723)
+scale = Vector2(0.0650831, 0.0650831)
+texture = ExtResource("4_2ce43")
+script = ExtResource("6_7vk8o")
+
+[node name="Label" type="Label" parent="Gover"]
+offset_left = -2596.68
+offset_top = 2366.21
+offset_right = 2730.32
+offset_bottom = 3128.21
+theme_override_colors/font_color = Color(0.982612, 0.98172, 0, 1)
+theme_override_fonts/font = ExtResource("5_2ce43")
+theme_override_font_sizes/font_size = 761
+text = "朝鲜国务委员会"
+
+[node name="Area2D" type="Area2D" parent="Gover"]
+unique_name_in_owner = true
+position = Vector2(-676.059, 122.92)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Gover/Area2D"]
+position = Vector2(-1167.74, -92.1898)
+scale = Vector2(179.965, 179.965)
+shape = SubResource("RectangleShape2D_7vk8o")
+
+[node name="殿" type="Sprite2D" parent="."]
+position = Vector2(280, 721)
+scale = Vector2(0.10767, 0.10767)
+texture = ExtResource("6_iir8i")
+script = ExtResource("9_1lv6a")
+
+[node name="Label" type="Label" parent="殿"]
+offset_left = -1838.96
+offset_top = 1290.99
+offset_right = 1741.04
+offset_bottom = 2007.99
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_2ce43")
+theme_override_font_sizes/font_size = 716
+text = "宣传鼓动部"
+
+[node name="ddianArea2D" type="Area2D" parent="殿"]
+unique_name_in_owner = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="殿/ddianArea2D"]
+position = Vector2(1235.26, 9.28764)
+scale = Vector2(55.065, 55.065)
+shape = SubResource("RectangleShape2D_1lv6a")
+
+[node name="55Guandi" type="Sprite2D" parent="."]
+position = Vector2(865, 224.876)
+scale = Vector2(0.0474856, 0.0474856)
+texture = ExtResource("7_ns42a")
+script = ExtResource("11_dx0n5")
+
+[node name="Label" type="Label" parent="55Guandi"]
+offset_left = 3874.86
+offset_top = -1408.34
+offset_right = 5438.86
+offset_bottom = -1016.34
+theme_override_colors/font_color = Color(0.941176, 0.964706, 0.941176, 1)
+theme_override_fonts/font = ExtResource("5_2ce43")
+theme_override_font_sizes/font_size = 1351
+text = "龙城官邸"
+
+[node name="55gong" type="Area2D" parent="55Guandi"]
+unique_name_in_owner = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="55Guandi/55gong"]
+position = Vector2(-21.059, 23.6703)
+scale = Vector2(205.845, 205.845)
+shape = SubResource("RectangleShape2D_3ne0a")
+
+[node name="Dorjpg" type="Sprite2D" parent="."]
+position = Vector2(892, 934)
+scale = Vector2(0.10851, 0.10851)
+texture = ExtResource("8_2ce43")
+
+[node name="peple" type="Node2D" parent="."]
+
+[node name="peolp" parent="peple" instance=ExtResource("9_2ce43")]
+position = Vector2(573, 658)
+autoplay = "default"
+
+[node name="peolp2" parent="peple" instance=ExtResource("9_2ce43")]
+position = Vector2(635, 662)
+autoplay = "default"
+
+[node name="peolp3" parent="peple" instance=ExtResource("9_2ce43")]
+position = Vector2(697, 660)
+autoplay = "default"
+
+[node name="peolp4" parent="peple" instance=ExtResource("9_2ce43")]
+position = Vector2(746, 659)
+autoplay = "default"
+
+[node name="peolp5" parent="peple" instance=ExtResource("9_2ce43")]
+position = Vector2(748, 609)
+autoplay = "default"
+
+[node name="peolp6" parent="peple" instance=ExtResource("9_2ce43")]
+position = Vector2(757, 561)
+autoplay = "default"
+
+[node name="peolp7" parent="peple" instance=ExtResource("9_2ce43")]
+position = Vector2(753, 514)
+autoplay = "default"
+
+[node name="peolp8" parent="peple" instance=ExtResource("9_2ce43")]
+position = Vector2(754, 460)
+autoplay = "default"
+
+[node name="peolp9" parent="peple" instance=ExtResource("9_2ce43")]
+position = Vector2(753, 406)
+autoplay = "default"
+
+[node name="peolp10" parent="peple" instance=ExtResource("9_2ce43")]
+position = Vector2(969, 372)
+autoplay = "default"
+
+[node name="peolp11" parent="peple" instance=ExtResource("9_2ce43")]
+position = Vector2(973, 412)
+autoplay = "default"
+
+[node name="peolp12" parent="peple" instance=ExtResource("9_2ce43")]
+position = Vector2(971, 453)
+autoplay = "default"
+
+[node name="peolp13" parent="peple" instance=ExtResource("9_2ce43")]
+position = Vector2(972, 493)
+autoplay = "default"
+
+[node name="peolp14" parent="peple" instance=ExtResource("9_2ce43")]
+position = Vector2(975, 543)
+autoplay = "default"
+
+[node name="peolp15" parent="peple" instance=ExtResource("9_2ce43")]
+position = Vector2(976, 583)
+autoplay = "default"
+
+[node name="peolp16" parent="peple" instance=ExtResource("9_2ce43")]
+position = Vector2(977, 623)
+autoplay = "default"
+
+[node name="peolp17" parent="peple" instance=ExtResource("9_2ce43")]
+position = Vector2(1005, 641)
+autoplay = "default"
+
+[node name="peolp18" parent="peple" instance=ExtResource("9_2ce43")]
+position = Vector2(1046, 643)
+autoplay = "default"
+
+[node name="peolp19" parent="peple" instance=ExtResource("9_2ce43")]
+position = Vector2(1084, 641)
+autoplay = "default"
+
+[node name="peolp20" parent="peple" instance=ExtResource("9_2ce43")]
+position = Vector2(1129, 641)
+autoplay = "default"
+
+[node name="peolp21" parent="peple" instance=ExtResource("9_2ce43")]
+position = Vector2(1170, 641)
+autoplay = "default"
+
+[node name="peolp22" parent="peple" instance=ExtResource("9_2ce43")]
+position = Vector2(1203, 643)
+autoplay = "default"
+
+[node name="peolp23" parent="peple" instance=ExtResource("9_2ce43")]
+position = Vector2(1234, 643)
+autoplay = "default"
+
+[node name="peolp24" parent="peple" instance=ExtResource("9_2ce43")]
+position = Vector2(1267, 642)
+autoplay = "default"
+
+[node name="peolp25" parent="peple" instance=ExtResource("9_2ce43")]
+position = Vector2(1301, 641)
+autoplay = "default"
+
+[node name="peolp26" parent="peple" instance=ExtResource("9_2ce43")]
+position = Vector2(1335, 640)
+autoplay = "default"
+
+[node name="peolp27" parent="peple" instance=ExtResource("9_2ce43")]
+position = Vector2(1335, 640)
+autoplay = "default"
+
+[node name="peolp28" parent="peple" instance=ExtResource("9_2ce43")]
+position = Vector2(1336, 770)
+autoplay = "default"
+
+[node name="peolp29" parent="peple" instance=ExtResource("9_2ce43")]
+position = Vector2(1296, 773)
+autoplay = "default"
+
+[node name="peolp30" parent="peple" instance=ExtResource("9_2ce43")]
+position = Vector2(1251, 772)
+autoplay = "default"
+
+[node name="peolp31" parent="peple" instance=ExtResource("9_2ce43")]
+position = Vector2(1203, 774)
+autoplay = "default"
+
+[node name="peolp32" parent="peple" instance=ExtResource("9_2ce43")]
+position = Vector2(1170, 772)
+autoplay = "default"
+
+[node name="peolp33" parent="peple" instance=ExtResource("9_2ce43")]
+position = Vector2(1143, 772)
+autoplay = "default"
+
+[node name="peolp34" parent="peple" instance=ExtResource("9_2ce43")]
+position = Vector2(623, 771)
+autoplay = "default"
+
+[node name="peolp35" parent="peple" instance=ExtResource("9_2ce43")]
+position = Vector2(576, 772)
+autoplay = "default"
+
+[node name="peolp36" parent="peple" instance=ExtResource("9_2ce43")]
+position = Vector2(547, 772)
+autoplay = "default"
+
+[node name="ui" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="ui"]
+layout_mode = 0
+offset_top = 10.0
+offset_right = 202.0
+offset_bottom = 112.0
+theme_override_colors/font_color = Color(0.984314, 0.980392, 0, 1)
+theme_override_fonts/font = ExtResource("5_2ce43")
+theme_override_font_sizes/font_size = 101
+text = "财政"
+
+[node name="Label2" type="Label" parent="ui"]
+layout_mode = 0
+offset_left = 968.0
+offset_top = 10.0
+offset_right = 1170.0
+offset_bottom = 112.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_2ce43")
+theme_override_font_sizes/font_size = 101
+text = "主体"
+
+[node name="Label3" type="Label" parent="ui"]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 143.0
+offset_right = 206.0
+offset_bottom = 245.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_2ce43")
+theme_override_font_sizes/font_size = 101
+text = "压力"
+
+[node name="caizheng" type="HBoxContainer" parent="ui"]
+layout_mode = 0
+offset_left = 205.0
+offset_top = 33.0
+offset_right = 741.0
+offset_bottom = 83.0
+scale = Vector2(1.4173, 1.4173)
+script = ExtResource("14_6kgdj")
+
+[node name="TextureRect" type="TextureRect" parent="ui/caizheng"]
+layout_mode = 2
+texture = ExtResource("12_pypdm")
+
+[node name="TextureRect2" type="TextureRect" parent="ui/caizheng"]
+layout_mode = 2
+texture = ExtResource("12_pypdm")
+
+[node name="TextureRect3" type="TextureRect" parent="ui/caizheng"]
+layout_mode = 2
+texture = ExtResource("12_pypdm")
+
+[node name="TextureRect4" type="TextureRect" parent="ui/caizheng"]
+layout_mode = 2
+texture = ExtResource("12_pypdm")
+
+[node name="TextureRect5" type="TextureRect" parent="ui/caizheng"]
+layout_mode = 2
+texture = ExtResource("12_pypdm")
+
+[node name="TextureRect6" type="TextureRect" parent="ui/caizheng"]
+layout_mode = 2
+texture = ExtResource("12_pypdm")
+
+[node name="TextureRect7" type="TextureRect" parent="ui/caizheng"]
+layout_mode = 2
+texture = ExtResource("12_pypdm")
+
+[node name="TextureRect8" type="TextureRect" parent="ui/caizheng"]
+layout_mode = 2
+texture = ExtResource("12_pypdm")
+
+[node name="TextureRect9" type="TextureRect" parent="ui/caizheng"]
+layout_mode = 2
+texture = ExtResource("12_pypdm")
+
+[node name="TextureRect10" type="TextureRect" parent="ui/caizheng"]
+layout_mode = 2
+texture = ExtResource("12_pypdm")
+
+[node name="zhuti" type="HBoxContainer" parent="ui"]
+layout_mode = 0
+offset_left = 1189.0
+offset_top = 35.0
+offset_right = 1779.0
+offset_bottom = 85.0
+scale = Vector2(1.18341, 1.18341)
+script = ExtResource("16_ef1v8")
+
+[node name="TextureRect" type="TextureRect" parent="ui/zhuti"]
+layout_mode = 2
+texture = ExtResource("13_8mocl")
+
+[node name="TextureRect2" type="TextureRect" parent="ui/zhuti"]
+layout_mode = 2
+texture = ExtResource("13_8mocl")
+
+[node name="TextureRect3" type="TextureRect" parent="ui/zhuti"]
+layout_mode = 2
+texture = ExtResource("13_8mocl")
+
+[node name="TextureRect4" type="TextureRect" parent="ui/zhuti"]
+layout_mode = 2
+texture = ExtResource("13_8mocl")
+
+[node name="TextureRect5" type="TextureRect" parent="ui/zhuti"]
+layout_mode = 2
+texture = ExtResource("13_8mocl")
+
+[node name="TextureRect6" type="TextureRect" parent="ui/zhuti"]
+layout_mode = 2
+texture = ExtResource("13_8mocl")
+
+[node name="TextureRect7" type="TextureRect" parent="ui/zhuti"]
+layout_mode = 2
+texture = ExtResource("13_8mocl")
+
+[node name="TextureRect8" type="TextureRect" parent="ui/zhuti"]
+layout_mode = 2
+texture = ExtResource("13_8mocl")
+
+[node name="TextureRect9" type="TextureRect" parent="ui/zhuti"]
+layout_mode = 2
+texture = ExtResource("13_8mocl")
+
+[node name="TextureRect10" type="TextureRect" parent="ui/zhuti"]
+layout_mode = 2
+texture = ExtResource("13_8mocl")
+
+[node name="tali" type="HBoxContainer" parent="ui"]
+layout_mode = 0
+offset_left = 205.0
+offset_top = 171.0
+offset_right = 795.0
+offset_bottom = 221.0
+scale = Vector2(0.82108, 0.82108)
+script = ExtResource("16_crdgq")
+
+[node name="TextureRect" type="TextureRect" parent="ui/tali"]
+layout_mode = 2
+texture = ExtResource("14_ffx64")
+
+[node name="TextureRect2" type="TextureRect" parent="ui/tali"]
+layout_mode = 2
+texture = ExtResource("14_ffx64")
+
+[node name="TextureRect3" type="TextureRect" parent="ui/tali"]
+layout_mode = 2
+texture = ExtResource("14_ffx64")
+
+[node name="TextureRect4" type="TextureRect" parent="ui/tali"]
+layout_mode = 2
+texture = ExtResource("14_ffx64")
+
+[node name="TextureRect5" type="TextureRect" parent="ui/tali"]
+layout_mode = 2
+texture = ExtResource("14_ffx64")
+
+[node name="TextureRect6" type="TextureRect" parent="ui/tali"]
+layout_mode = 2
+texture = ExtResource("14_ffx64")
+
+[node name="TextureRect7" type="TextureRect" parent="ui/tali"]
+layout_mode = 2
+texture = ExtResource("14_ffx64")
+
+[node name="TextureRect8" type="TextureRect" parent="ui/tali"]
+layout_mode = 2
+texture = ExtResource("14_ffx64")
+
+[node name="TextureRect9" type="TextureRect" parent="ui/tali"]
+layout_mode = 2
+texture = ExtResource("14_ffx64")
+
+[node name="TextureRect10" type="TextureRect" parent="ui/tali"]
+layout_mode = 2
+texture = ExtResource("14_ffx64")
+
+[node name="TextureRect11" type="TextureRect" parent="ui/tali"]
+layout_mode = 2
+texture = ExtResource("14_ffx64")
+
+[node name="Label4" type="Label" parent="ui"]
+layout_mode = 0
+offset_left = 1558.0
+offset_top = 121.0
+offset_right = 1666.0
+offset_bottom = 158.0
+scale = Vector2(2.35058, 2.35536)
+theme_override_colors/font_color = Color(0.941176, 0.964706, 0.941176, 1)
+theme_override_fonts/font = ExtResource("5_2ce43")
+theme_override_font_sizes/font_size = 36
+text = "天数："
+script = ExtResource("15_8mocl")
+
+[node name="gaozhi" type="Node2D" parent="."]
+script = ExtResource("10_ns42a")
+
+[node name="Govp" type="Sprite2D" parent="gaozhi"]
+position = Vector2(893, 561)
+texture = ExtResource("10_iir8i")
+
+[node name="Label" type="Label" parent="gaozhi"]
+offset_left = 813.0
+offset_top = 168.0
+offset_right = 975.0
+offset_bottom = 250.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_2ce43")
+theme_override_font_sizes/font_size = 81
+text = "告知"
+
+[node name="Label2" type="Label" parent="gaozhi"]
+offset_left = 617.0
+offset_top = 270.0
+offset_right = 1175.0
+offset_bottom = 547.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_2ce43")
+theme_override_font_sizes/font_size = 31
+text = "将军每天会从龙城官邸出发前往朝鲜国务
+委员会（随机偏财政事件）或宣传鼓动部
+（随机偏主体事件）处理政务，处理完政
+务将军会疲惫增加压力（压力相当于行政
+效率代表将军处理事件的好坏）这时候将
+军的一天就结束了，将军会回到龙城官邸
+休息，当然将军也可以不处理政务直接
+回家。"
+
+[node name="Label3" type="Label" parent="gaozhi"]
+offset_left = 627.0
+offset_top = 552.0
+offset_right = 987.0
+offset_bottom = 669.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_2ce43")
+theme_override_font_sizes/font_size = 36
+text = "财政或主体到10会胜利
+反之到0则会失败
+一共可以进行10天"
+
+[node name="Label4" type="Label" parent="gaozhi"]
+offset_left = 623.0
+offset_top = 681.0
+offset_right = 1459.0
+offset_bottom = 758.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_2ce43")
+theme_override_font_sizes/font_size = 50
+text = "纯属玩梗切勿当真！！！"
+
+[node name="Button" type="Button" parent="gaozhi"]
+offset_left = 776.0
+offset_top = 826.0
+offset_right = 1027.0
+offset_bottom = 945.0
+theme_override_font_sizes/font_size = 81
+text = "知道了"
+
+[node name="zhuan" type="Node2D" parent="."]
+position = Vector2(-1874, -892)
+
+[node name="day" parent="zhuan" instance=ExtResource("20_0gti6")]
+unique_name_in_owner = true
+visible = false
+position = Vector2(2834, 1426)
+frame = 4
+frame_progress = 0.837809
+
+[node name="night" parent="zhuan" instance=ExtResource("19_kv15s")]
+unique_name_in_owner = true
+visible = false
+position = Vector2(2832, 1427)
+frame_progress = 0.571739
+
+[node name="MenuButton" type="MenuButton" parent="."]
+offset_left = 11.0
+offset_top = 281.0
+offset_right = 51.0
+offset_bottom = 312.0
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_2ce43")
+theme_override_font_sizes/font_size = 41
+text = "音乐"
+script = ExtResource("22_8k41p")
+
+[connection signal="body_entered" from="55Guandi/55gong" to="55Guandi" method="_on_gong_body_entered"]
+[connection signal="pressed" from="gaozhi/Button" to="gaozhi" method="_on_button_pressed"]

@@ -1,0 +1,82 @@
+[gd_scene load_steps=4 format=3 uid="uid://b86jajug4ses"]
+
+[ext_resource type="Texture2D" uid="uid://doj5ft6lqboyy" path="res://source/govp.jpg" id="1_4ghus"]
+[ext_resource type="FontFile" uid="uid://dmgf8lvt2t4sv" path="res://source/VonwaonBitmap-16px.ttf" id="2_y08fm"]
+[ext_resource type="Script" uid="uid://bxrvr6biapcm8" path="res://event/economy/control1.gd" id="3_y08fm"]
+
+[node name="1" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_4ghus")
+
+[node name="Label" type="Label" parent="."]
+offset_left = -108.0
+offset_top = -401.0
+offset_right = 356.0
+offset_bottom = -284.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_y08fm")
+theme_override_font_sizes/font_size = 116
+text = "简报"
+
+[node name="Label2" type="Label" parent="."]
+offset_left = -270.0
+offset_top = -257.0
+offset_right = 277.0
+offset_bottom = 48.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_y08fm")
+theme_override_font_sizes/font_size = 41
+text = "联合国将朝鲜煤炭出口压缩至
+120万吨/年（制裁前16%），
+违规将触发SWIFT二级制裁。
+港口积压80万吨煤炭面临自燃
+风险，矿工抗议拖欠工资冲击
+党委机关。若30天内未解决，
+12座煤矿将停产"
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("3_y08fm")
+button1_sovereignty = -0.5
+button2_finance = -0.5
+button3_finance = 0.5
+button3_sovereignty = 0.5
+button3_pressure = 2
+
+[node name="Button" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = -227.0
+offset_top = 74.0
+offset_right = -49.0
+offset_bottom = 173.0
+theme_override_fonts/font = ExtResource("2_y08fm")
+theme_override_font_sizes/font_size = 66
+text = "接受走私分成"
+
+[node name="Button2" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = -227.0
+offset_top = 182.0
+offset_right = -49.0
+offset_bottom = 281.0
+theme_override_fonts/font = ExtResource("2_y08fm")
+theme_override_font_sizes/font_size = 66
+text = "转内需发电"
+
+[node name="Button3" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = -227.0
+offset_top = 287.0
+offset_right = -49.0
+offset_bottom = 386.0
+theme_override_fonts/font = ExtResource("2_y08fm")
+theme_override_font_sizes/font_size = 66
+text = "镇压矿工抗议"
+
+[connection signal="pressed" from="Control/Button" to="Control" method="_on_button_pressed"]
+[connection signal="pressed" from="Control/Button2" to="Control" method="_on_button_2_pressed"]
+[connection signal="pressed" from="Control/Button3" to="Control" method="_on_button_3_pressed"]

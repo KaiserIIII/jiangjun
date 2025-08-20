@@ -1,0 +1,79 @@
+[gd_scene load_steps=4 format=3 uid="uid://2spxc7jgjqs1"]
+
+[ext_resource type="Texture2D" uid="uid://doj5ft6lqboyy" path="res://source/govp.jpg" id="1_ra0rn"]
+[ext_resource type="FontFile" uid="uid://dmgf8lvt2t4sv" path="res://source/VonwaonBitmap-16px.ttf" id="2_usmp0"]
+[ext_resource type="Script" uid="uid://op7577riovri" path="res://event/economy/15.gd" id="3_usmp0"]
+
+[node name="1" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_ra0rn")
+
+[node name="Label" type="Label" parent="."]
+offset_left = -111.0
+offset_top = -405.0
+offset_right = 121.0
+offset_bottom = -288.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_usmp0")
+theme_override_font_sizes/font_size = 116
+text = "简报"
+
+[node name="Label2" type="Label" parent="."]
+offset_left = -247.0
+offset_top = -248.0
+offset_right = -15.0
+offset_bottom = -131.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_usmp0")
+theme_override_font_sizes/font_size = 41
+text = "平壤精英阶层追捧法国化妆
+品，年走私额达1.2亿美元。
+税务总局提议征收300%奢侈
+品税，但情报显示金氏家族参
+与分销网络"
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("3_usmp0")
+button1_sovereignty = -0.5
+button1_pressure = 2
+button2_finance = 1.5
+button2_sovereignty = -1.0
+button3_finance = 0.5
+button3_sovereignty = -0.5
+button3_pressure = 1
+
+[node name="Button" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = -227.0
+offset_top = 74.0
+offset_right = -49.0
+offset_bottom = 173.0
+theme_override_font_sizes/font_size = 66
+text = "天价征税"
+
+[node name="Button2" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = -227.0
+offset_top = 182.0
+offset_right = -49.0
+offset_bottom = 281.0
+theme_override_font_sizes/font_size = 66
+text = "取缔走私链"
+
+[node name="Button3" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = -227.0
+offset_top = 287.0
+offset_right = -49.0
+offset_bottom = 386.0
+theme_override_font_sizes/font_size = 66
+text = "国产替代品"
+
+[connection signal="pressed" from="Control/Button" to="Control" method="_on_button_pressed"]
+[connection signal="pressed" from="Control/Button2" to="Control" method="_on_button_2_pressed"]
+[connection signal="pressed" from="Control/Button3" to="Control" method="_on_button_3_pressed"]

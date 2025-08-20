@@ -1,0 +1,86 @@
+[gd_scene load_steps=4 format=3 uid="uid://25j61fhg28gc"]
+
+[ext_resource type="Texture2D" uid="uid://doj5ft6lqboyy" path="res://source/govp.jpg" id="1_3wybp"]
+[ext_resource type="FontFile" uid="uid://dmgf8lvt2t4sv" path="res://source/VonwaonBitmap-16px.ttf" id="2_yp5ul"]
+[ext_resource type="Script" uid="uid://c6n57m4sm8btt" path="res://event/main/5.gd" id="3_3wybp"]
+
+[node name="1" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_3wybp")
+
+[node name="Label" type="Label" parent="."]
+offset_left = -42.0
+offset_top = -374.0
+offset_right = 944.0
+offset_bottom = -257.0
+scale = Vector2(0.498149, 0.498149)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_yp5ul")
+theme_override_font_sizes/font_size = 116
+text = "吃！"
+
+[node name="Label2" type="Label" parent="."]
+offset_left = -278.0
+offset_top = -287.0
+offset_right = 296.0
+offset_bottom = 70.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_yp5ul")
+theme_override_font_sizes/font_size = 41
+text = "无论是什么阶层的人，吃总能
+获得或多或少的慰藉，至于为
+什么要重视吃？首先是保证金
+氏家族一贯的体态，其次民以
+食为天嘛，作为人民的太阳，
+一定要吃好。"
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("3_3wybp")
+button1_finance = 0.0
+button1_sovereignty = 0.0
+button1_pressure = -1
+button2_finance = 0.0
+button2_sovereignty = 0.5
+button2_pressure = -1
+button3_finance = -0.5
+button3_sovereignty = -0.5
+button3_pressure = -2
+
+[node name="Button" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = -227.0
+offset_top = 74.0
+offset_right = -49.0
+offset_bottom = 173.0
+theme_override_fonts/font = ExtResource("2_yp5ul")
+theme_override_font_sizes/font_size = 66
+text = "吃朝鲜冷面"
+
+[node name="Button2" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = -227.0
+offset_top = 182.0
+offset_right = -49.0
+offset_bottom = 281.0
+theme_override_fonts/font = ExtResource("2_yp5ul")
+theme_override_font_sizes/font_size = 66
+text = "吃参鸡汤"
+
+[node name="Button3" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = -334.0
+offset_top = 278.0
+offset_right = 334.0
+offset_bottom = 377.0
+theme_override_fonts/font = ExtResource("2_yp5ul")
+theme_override_font_sizes/font_size = 66
+text = "吃牛排、龙虾、鱼子酱"
+
+[connection signal="pressed" from="Control/Button" to="Control" method="_on_button_pressed"]
+[connection signal="pressed" from="Control/Button2" to="Control" method="_on_button_2_pressed"]
+[connection signal="pressed" from="Control/Button3" to="Control" method="_on_button_3_pressed"]

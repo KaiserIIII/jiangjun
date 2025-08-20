@@ -1,0 +1,35 @@
+[gd_scene load_steps=4 format=3 uid="uid://b1w06aqrrxbfq"]
+
+[ext_resource type="Texture2D" uid="uid://yrf31alhtcuy" path="res://source/changj/pingyong.png" id="1_g2vei"]
+[ext_resource type="FontFile" uid="uid://dmgf8lvt2t4sv" path="res://source/VonwaonBitmap-16px.ttf" id="2_2nbxk"]
+[ext_resource type="Script" uid="uid://7u16ww5humi5" path="res://event/end/button4.gd" id="3_lhnup"]
+
+[node name="caizhingwin" type="Node2D"]
+
+[node name="Pingyong" type="Sprite2D" parent="."]
+position = Vector2(1018.73, 642.5)
+scale = Vector2(0.256967, 0.256967)
+texture = ExtResource("1_g2vei")
+
+[node name="Label" type="Label" parent="."]
+offset_left = 836.0
+offset_top = 12.0
+offset_right = 1956.0
+offset_bottom = 258.0
+theme_override_colors/font_color = Color(0.941176, 0.964706, 0.941176, 1)
+theme_override_fonts/font = ExtResource("2_2nbxk")
+theme_override_font_sizes/font_size = 80
+text = "朝鲜在您的领导下稳定运行，
+也许这就是您为什么比你的
+哥哥更适合这个位置的原因吧。"
+
+[node name="Button" type="Button" parent="."]
+offset_left = 1306.0
+offset_top = 308.0
+offset_right = 1516.0
+offset_bottom = 454.0
+theme_override_font_sizes/font_size = 101
+text = "乐！"
+script = ExtResource("3_lhnup")
+
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]

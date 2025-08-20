@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://pexuvlegw2uk"
+path="res://.godot/imported/群星 - 朝鲜国歌-爱国歌.mp3-9814540a544d92a0a75718116eff3199.mp3str"
+
+[deps]
+
+source_file="res://source/Music/群星 - 朝鲜国歌-爱国歌.mp3"
+dest_files=["res://.godot/imported/群星 - 朝鲜国歌-爱国歌.mp3-9814540a544d92a0a75718116eff3199.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

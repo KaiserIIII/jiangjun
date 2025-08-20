@@ -1,0 +1,83 @@
+[gd_scene load_steps=4 format=3 uid="uid://cvyecky4k4ile"]
+
+[ext_resource type="Texture2D" uid="uid://doj5ft6lqboyy" path="res://source/govp.jpg" id="1_13ntl"]
+[ext_resource type="FontFile" uid="uid://dmgf8lvt2t4sv" path="res://source/VonwaonBitmap-16px.ttf" id="2_fr6b1"]
+[ext_resource type="Script" uid="uid://gspc1ybkxint" path="res://event/diplomacy/15.gd" id="3_13ntl"]
+
+[node name="1" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_13ntl")
+
+[node name="Label" type="Label" parent="."]
+offset_left = -111.0
+offset_top = -405.0
+offset_right = 121.0
+offset_bottom = -288.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_fr6b1")
+theme_override_font_sizes/font_size = 116
+text = "简报"
+
+[node name="Label2" type="Label" parent="."]
+offset_left = -270.0
+offset_top = -257.0
+offset_right = 277.0
+offset_bottom = 48.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_fr6b1")
+theme_override_font_sizes/font_size = 41
+text = "研发脑机接口头盔监测公民思
+想纯度，达标者奖励配给。临
+床测试致12%使用者癫痫发
+作，联合国指控“数字化酷
+刑”。"
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("3_13ntl")
+button1_finance = -2.0
+button1_sovereignty = 3.0
+button1_pressure = 3
+button2_sovereignty = 2.0
+button2_pressure = 2
+button3_finance = 1.0
+button3_sovereignty = -1.0
+button3_pressure = 2
+
+[node name="Button" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = -227.0
+offset_top = 74.0
+offset_right = -49.0
+offset_bottom = 173.0
+theme_override_fonts/font = ExtResource("2_fr6b1")
+theme_override_font_sizes/font_size = 66
+text = "全民强制佩戴"
+
+[node name="Button2" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = -227.0
+offset_top = 182.0
+offset_right = -49.0
+offset_bottom = 281.0
+theme_override_fonts/font = ExtResource("2_fr6b1")
+theme_override_font_sizes/font_size = 66
+text = "公务员先行"
+
+[node name="Button3" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = -227.0
+offset_top = 287.0
+offset_right = -49.0
+offset_bottom = 386.0
+theme_override_fonts/font = ExtResource("2_fr6b1")
+theme_override_font_sizes/font_size = 66
+text = "停止项目"
+
+[connection signal="pressed" from="Control/Button" to="Control" method="_on_button_pressed"]
+[connection signal="pressed" from="Control/Button2" to="Control" method="_on_button_2_pressed"]
+[connection signal="pressed" from="Control/Button3" to="Control" method="_on_button_3_pressed"]

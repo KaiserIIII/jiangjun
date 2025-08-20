@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://xmqvxgqjrs6n"
+path="res://.godot/imported/神霄周证易 - 青丝（等什么君）.mp3-86af95d17cbef2cee67c93e7339b02a9.mp3str"
+
+[deps]
+
+source_file="res://source/Music/神霄周证易 - 青丝（等什么君）.mp3"
+dest_files=["res://.godot/imported/神霄周证易 - 青丝（等什么君）.mp3-86af95d17cbef2cee67c93e7339b02a9.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

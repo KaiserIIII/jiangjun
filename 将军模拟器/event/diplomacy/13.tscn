@@ -1,0 +1,84 @@
+[gd_scene load_steps=4 format=3 uid="uid://w0y7e35yjem4"]
+
+[ext_resource type="Texture2D" uid="uid://doj5ft6lqboyy" path="res://source/govp.jpg" id="1_wv44v"]
+[ext_resource type="FontFile" uid="uid://dmgf8lvt2t4sv" path="res://source/VonwaonBitmap-16px.ttf" id="2_rkkjp"]
+[ext_resource type="Script" uid="uid://bxrvr6biapcm8" path="res://event/economy/control1.gd" id="3_cg5ah"]
+
+[node name="1" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_wv44v")
+
+[node name="Label" type="Label" parent="."]
+offset_left = -111.0
+offset_top = -405.0
+offset_right = 121.0
+offset_bottom = -288.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_rkkjp")
+theme_override_font_sizes/font_size = 116
+text = "简报"
+
+[node name="Label2" type="Label" parent="."]
+offset_left = -270.0
+offset_top = -257.0
+offset_right = 277.0
+offset_bottom = 48.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_rkkjp")
+theme_override_font_sizes/font_size = 41
+text = "在干旱农田安装传感器，浇水
+权限绑定思想测评分数：满分
+每日3次，不及格仅1次。联合
+国警告“将人权与生存权捆
+绑”，农民实测减产23%。保
+守派盛赞“创新性思想激励”"
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("3_cg5ah")
+button1_finance = -2.0
+button1_sovereignty = 2.0
+button1_pressure = 2
+button2_finance = 2.0
+button2_sovereignty = -1.0
+button3_finance = -3.0
+button3_sovereignty = 3.0
+button3_pressure = 2
+
+[node name="Button" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = -227.0
+offset_top = 74.0
+offset_right = -49.0
+offset_bottom = 173.0
+theme_override_fonts/font = ExtResource("2_rkkjp")
+theme_override_font_sizes/font_size = 66
+text = "武力推行全国"
+
+[node name="Button2" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = -227.0
+offset_top = 182.0
+offset_right = -49.0
+offset_bottom = 281.0
+theme_override_fonts/font = ExtResource("2_rkkjp")
+theme_override_font_sizes/font_size = 66
+text = "别折腾农民了"
+
+[node name="Button3" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = -227.0
+offset_top = 287.0
+offset_right = -49.0
+offset_bottom = 386.0
+theme_override_fonts/font = ExtResource("2_rkkjp")
+theme_override_font_sizes/font_size = 66
+text = "国家投资建设"
+
+[connection signal="pressed" from="Control/Button" to="Control" method="_on_button_pressed"]
+[connection signal="pressed" from="Control/Button2" to="Control" method="_on_button_2_pressed"]
+[connection signal="pressed" from="Control/Button3" to="Control" method="_on_button_3_pressed"]
