@@ -1,58 +1,40 @@
-# General Simulator (将军模拟器)
+# General Simulator · 将军模拟器
 
-> A Chinese-language strategy and decision-simulation prototype built with Godot 4.4.
+[简体中文](README_zh.md)
 
-## About
+A Chinese-language strategy prototype built with Godot 4.4. Players respond to political, diplomatic, and economic events while managing finance, sovereignty, public pressure, and elapsed time.
 
-The player manages a set of competing state variables—including finance, sovereignty, public pressure, and time—while responding to political, diplomatic, and economic events. Decisions change the global state and lead to different success or failure scenes.
+## Gameplay and implementation
 
-The playable Godot project is stored in the [`将军模拟器`](将军模拟器) directory.
+- Event-driven decisions update shared game state.
+- Competing resources and end conditions lead to multiple outcomes.
+- Godot autoloads manage state, scene transitions, and background music.
+- Pixel-art assets integrate with the Aseprite importer.
+- The project uses a 1920×1080 canvas and includes desktop export presets.
 
-## Highlights
+## Run
 
-- Event-driven decision scenes covering diplomacy and the economy.
-- Global state management for finance, sovereignty, pressure, and elapsed days.
-- Multiple win and loss outcomes.
-- Pixel-art assets and an integrated Aseprite importer.
-- Scene and background-music managers implemented as Godot autoloads.
-- Desktop export presets and a 1920×1080 canvas.
+Install Godot 4.4, then import [将军模拟器/project.godot](将军模拟器/project.godot) from the Project Manager and press **F5**.
 
-## Requirements
-
-- [Godot 4.4](https://godotengine.org/) or a compatible newer 4.x release
-- Aseprite is optional unless you need to reimport the `.aseprite` source assets
-
-## Run the project
+Alternatively, with Godot available on `PATH`:
 
 ```bash
-git clone https://github.com/KaiserIIII/jiangjun.git
-cd jiangjun/将军模拟器
-godot --editor project.godot
+godot --path "将军模拟器" --editor
 ```
 
-Alternatively, import `将军模拟器/project.godot` from the Godot Project Manager and press **F6/F5** to run it.
+Aseprite is needed only when reimporting the `.aseprite` source assets. Configure its executable path under **Project Settings → Advanced Settings → Aseprite Importers**.
 
-## Aseprite configuration
+## Project structure
 
-The project includes the `nklbdev.aseprite_importers` add-on. The committed `project.godot` contains a developer-specific Aseprite executable path. If you need to reimport source artwork, update the path under:
+| Path | Responsibility |
+| --- | --- |
+| [Global.gd](将军模拟器/Global.gd) | Shared state and end-condition checks |
+| [daima/](将军模拟器/daima/) | Scene, interface, and music scripts |
+| [bisic/](将军模拟器/bisic/) | Core scenes |
+| [event/](将军模拟器/event/) | Decisions and ending events |
+| [source/](将军模拟器/source/) | Art, fonts, and audio |
+| [addons/](将军模拟器/addons/) | Aseprite importer |
 
-```text
-Project Settings → Advanced Settings → Aseprite Importers
-```
+## Licensing
 
-## Project layout
-
-```text
-将军模拟器/
-├── project.godot
-├── Global.gd                 # Shared game state and end-condition checks
-├── daima/                    # Scene, UI, and music scripts
-├── bisic/                    # Core scenes
-├── event/                    # Diplomacy, economy, and ending events
-├── source/                   # Art, fonts, and audio assets
-└── addons/                   # Godot Aseprite importer
-```
-
-## Asset and licensing notice
-
-The included Aseprite importer carries its own MIT license under `将军模拟器/LICENSE`. That file does not necessarily license the game code, artwork, fonts, or audio as a whole. Some media may be third-party material; verify the rights for every asset before publishing or redistributing a build.
+The imported add-on includes a license in [将军模拟器/LICENSE](将军模拟器/LICENSE). A project-wide license for the game and its media is not specified; verify asset rights before distributing a build.
